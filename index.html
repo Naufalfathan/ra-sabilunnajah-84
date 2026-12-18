@@ -155,6 +155,64 @@
             margin-bottom: 15px;
         }
 
+        /* Tenaga Pendidik */
+        .guru-grid-wrap {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        .guru-card {
+            border: none;
+            border-radius: 1rem;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+            transition: 0.3s;
+            height: 100%;
+        }
+        .guru-card-kepala {
+            max-width: 280px;
+            width: 100%;
+            border: 2px solid var(--persis-green);
+            box-shadow: 0 10px 24px rgba(10, 106, 63, 0.14);
+        }
+        .guru-photo-btn {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 0;
+            background: #f1f3f5;
+            overflow: hidden;
+        }
+        .guru-img {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .guru-name {
+            color: var(--persis-green);
+            font-weight: 700;
+            font-size: clamp(.9rem, 3.2vw, 1.05rem);
+            line-height: 1.35;
+            margin-bottom: .5rem;
+        }
+        .guru-badge {
+            display: inline-block;
+            font-size: .8rem;
+            font-weight: 600;
+            padding: .3rem .85rem;
+            border-radius: 50px;
+            background-color: rgba(10, 106, 63, 0.1);
+            color: var(--persis-green);
+        }
+        .guru-badge-kepala {
+            background-color: var(--persis-green);
+            color: #fff;
+        }
+
         /* Gallery Images */
         .gallery-btn {
             display: block;
@@ -191,9 +249,13 @@
                 transform: scale(1.05);
                 box-shadow: 0 5px 15px rgba(0,0,0,0.2);
             }
-            .card-program:hover {
-                transform: translateY(-10px);
-                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            .card-program:hover,
+            .guru-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+            }
+            .guru-photo-btn:hover .guru-img {
+                transform: scale(1.03);
             }
         }
 
@@ -265,6 +327,7 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
                     <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tenaga-pendidik">Tenaga Pendidik</a></li>
                     <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
                     <li class="nav-item"><a class="nav-link" href="#fasilitas">Fasilitas</a></li>
                     <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
@@ -316,8 +379,94 @@
         </div>
     </section>
 
+    <!-- Tenaga Pendidik Section -->
+    <section id="tenaga-pendidik">
+        <div class="container">
+            <h2 class="section-title">Kepala RA &amp; Tenaga Pendidik</h2>
+            <p class="text-center mb-5">Pendidik berdedikasi yang membimbing tumbuh kembang serta pembiasaan akhlak mulia peserta didik RA Sabilunnajah Persis 84.</p>
+
+            <!-- Kepala RA -->
+            <div class="d-flex justify-content-center mb-4 mb-md-5">
+                <div class="card guru-card guru-card-kepala">
+                    <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Yati Supriati, S.Pd.I.">
+                        <img src="images/guru-yati-supriati.jpeg" class="guru-img" alt="Yati Supriati, S.Pd.I. - Kepala RA Sabilunnajah Persis 84" loading="lazy">
+                    </button>
+                    <div class="card-body text-center p-3">
+                        <h5 class="guru-name">Yati Supriati, S.Pd.I.</h5>
+                        <span class="guru-badge guru-badge-kepala">Kepala RA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tenaga Pendidik -->
+            <div class="guru-grid-wrap">
+                <div class="row g-3 g-md-4 justify-content-center">
+                    <div class="col-6 col-md-4">
+                        <div class="card guru-card">
+                            <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Pupu Purnamasari, S.Pd.I.">
+                                <img src="images/guru-pupu-purnamasari.jpeg" class="guru-img" alt="Pupu Purnamasari, S.Pd.I. - Tenaga Pendidik RA Sabilunnajah Persis 84" loading="lazy">
+                            </button>
+                            <div class="card-body text-center p-3">
+                                <h5 class="guru-name">Pupu Purnamasari, S.Pd.I.</h5>
+                                <span class="guru-badge">Tenaga Pendidik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="card guru-card">
+                            <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Arina Musallamatul Husna, S.Psi.">
+                                <img src="images/guru-arina-musallamatul-husna.jpeg" class="guru-img" alt="Arina Musallamatul Husna, S.Psi. - Tenaga Pendidik RA Sabilunnajah Persis 84" loading="lazy">
+                            </button>
+                            <div class="card-body text-center p-3">
+                                <h5 class="guru-name">Arina Musallamatul Husna, S.Psi.</h5>
+                                <span class="guru-badge">Tenaga Pendidik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="card guru-card">
+                            <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Ai Endah Suhaendah">
+                                <img src="images/guru-ai-endah-suhaendah.jpeg" class="guru-img" alt="Ai Endah Suhaendah - Tenaga Pendidik RA Sabilunnajah Persis 84" loading="lazy">
+                            </button>
+                            <div class="card-body text-center p-3">
+                                <h5 class="guru-name">Ai Endah Suhaendah</h5>
+                                <span class="guru-badge">Tenaga Pendidik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="card guru-card">
+                            <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Noer Khoer">
+                                <img src="images/guru-noer-khoer.jpeg" class="guru-img" alt="Noer Khoer - Tenaga Pendidik RA Sabilunnajah Persis 84" loading="lazy">
+                            </button>
+                            <div class="card-body text-center p-3">
+                                <h5 class="guru-name">Noer Khoer</h5>
+                                <span class="guru-badge">Tenaga Pendidik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="card guru-card">
+                            <button class="guru-photo-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto Dini Krisnawati">
+                                <img src="images/guru-dini-krisnawati.jpeg" class="guru-img" alt="Dini Krisnawati - Tenaga Pendidik RA Sabilunnajah Persis 84" loading="lazy">
+                            </button>
+                            <div class="card-body text-center p-3">
+                                <h5 class="guru-name">Dini Krisnawati</h5>
+                                <span class="guru-badge">Tenaga Pendidik</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Program Section -->
-    <section id="program">
+    <section id="program" class="bg-light">
         <div class="container">
             <h2 class="section-title">Program Unggulan</h2>
             <div class="row mt-5 text-center justify-content-center">
@@ -356,7 +505,7 @@
     </section>
 
     <!-- Fasilitas Section -->
-    <section id="fasilitas" class="bg-light">
+    <section id="fasilitas">
         <div class="container">
             <h2 class="section-title">Fasilitas Sekolah</h2>
             <p class="text-center mb-5">Fasilitas yang tersedia untuk mendukung kegiatan belajar, bermain, ibadah, serta kebutuhan peserta didik RA Sabilunnajah Persis 84.</p>
@@ -423,7 +572,7 @@
     </section>
 
     <!-- Galeri Section -->
-    <section id="galeri">
+    <section id="galeri" class="bg-light">
         <div class="container">
             <h2 class="section-title">Galeri Kegiatan</h2>
             <p class="text-center mb-5">Dokumentasi kegiatan belajar, pembiasaan ibadah, serta ekstrakurikuler tahfidz, menggambar dan mewarnai, drumband, dan manasik haji. Peserta didik juga meraih prestasi dalam bidang fashion show, mewarnai, gerak dan lagu, serta senam.</p>
@@ -431,28 +580,28 @@
             <div class="row g-2 g-md-4">
                 <!-- Foto kegiatan: ganti file di folder images/ bila ada foto baru -->
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Belajar"><img src="images/kegiatan-1-belajar.jpg" class="gallery-img" alt="Anak-anak belajar bersama di atas karpet" style="object-position: center 45%;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Belajar"><img src="images/kegiatan-1-belajar.jpg" class="gallery-img" alt="Anak-anak belajar bersama di atas karpet" style="object-position: center 45%;" loading="lazy"></button>
                 </div>
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Pembiasaan Ibadah"><img src="images/kegiatan-2-pembiasaan-ibadah.jpg" class="gallery-img" alt="Anak-anak duduk berbaris saat kegiatan pembiasaan ibadah" style="object-position: center;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Pembiasaan Ibadah"><img src="images/kegiatan-2-pembiasaan-ibadah.jpg" class="gallery-img" alt="Anak-anak duduk berbaris saat kegiatan pembiasaan ibadah" style="object-position: center;" loading="lazy"></button>
                 </div>
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Mengaji"><img src="images/kegiatan-3-mengaji.jpg" class="gallery-img" alt="Seorang anak belajar mengaji dengan membaca buku" style="object-position: center 25%;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Mengaji"><img src="images/kegiatan-3-mengaji.jpg" class="gallery-img" alt="Seorang anak belajar mengaji dengan membaca buku" style="object-position: center 25%;" loading="lazy"></button>
                 </div>
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Mewarnai"><img src="images/kegiatan-4-mewarnai.jpg" class="gallery-img" alt="Seorang anak menunjukkan hasil gambar mewarnainya" style="object-position: center 50%;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Mewarnai"><img src="images/kegiatan-4-mewarnai.jpg" class="gallery-img" alt="Seorang anak menunjukkan hasil gambar mewarnainya" style="object-position: center 50%;" loading="lazy"></button>
                 </div>
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Drumband"><img src="images/kegiatan-5-drumband.jpg" class="gallery-img" alt="Foto bersama peserta didik dalam kegiatan drumband" style="object-position: center;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Drumband"><img src="images/kegiatan-5-drumband.jpg" class="gallery-img" alt="Foto bersama peserta didik dalam kegiatan drumband" style="object-position: center;" loading="lazy"></button>
                 </div>
                 <div class="col-6 col-lg-4">
-                    <button class="gallery-btn" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Manasik Haji"><img src="images/kegiatan-6-manasik-haji.jpg" class="gallery-img" alt="Foto bersama peserta didik dalam kegiatan manasik haji" style="object-position: center;" loading="lazy"></button>
+                    <button class="gallery-btn js-photo-zoom" type="button" data-bs-toggle="modal" data-bs-target="#photoModal" aria-label="Perbesar foto kegiatan Manasik Haji"><img src="images/kegiatan-6-manasik-haji.jpg" class="gallery-img" alt="Foto bersama peserta didik dalam kegiatan manasik haji" style="object-position: center;" loading="lazy"></button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Modal foto galeri -->
+    <!-- Modal foto galeri & tenaga pendidik -->
     <div class="modal fade" id="photoModal" tabindex="-1" aria-label="Foto diperbesar" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered modal-lg">
             <div class="modal-content bg-transparent border-0">
@@ -468,7 +617,7 @@
             <h2 class="section-title">Hubungi Kami</h2>
             <div class="row mt-5">
                 <div class="col-md-5 mb-4">
-                    <h4 class="fw-bold mb-3" style="color: var(--persis-green);">Informasi Pendaftaran & Kontak</h4>
+                    <h4 class="fw-bold mb-3" style="color: var(--persis-green);">Informasi Pendaftaran &amp; Kontak</h4>
 
                     <div class="contact-item">
                         <i class="fa-solid fa-location-dot text-danger"></i>
@@ -535,9 +684,9 @@
             });
         });
 
-        // 2. Galeri: tampilkan foto yang diketuk di modal
+        // 2. Galeri & Tenaga Pendidik: tampilkan foto yang diketuk di modal
         const modalImg = document.getElementById('photoModalImg');
-        document.querySelectorAll('.gallery-btn').forEach((btn) => {
+        document.querySelectorAll('.js-photo-zoom').forEach((btn) => {
             btn.addEventListener('click', () => {
                 const img = btn.querySelector('img');
                 modalImg.src = img.src;
